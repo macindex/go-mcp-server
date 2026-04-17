@@ -219,4 +219,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-**Built with ❤️ by [Tiago Melo](https://tiagomelo.info/)
+**Built with ❤️ by [Claudio Holanda](https://www.linkedin.com/in/claudio-holanda)
